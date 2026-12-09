@@ -4,7 +4,7 @@ Thanks for checking out the Binder Examples repositories! These are
 example repositories that you can use for inspiration in creating
 your own Binder-ready repositories.
 
-## If you have a question of found a bug
+## If you have a question or found a bug
 
 Most of these repositories are not actively monitored, so we recommend
 asking for help in one of these locations:
